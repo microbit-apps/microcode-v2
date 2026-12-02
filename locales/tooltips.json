@@ -161,8 +161,8 @@
 
     "T190": "forward",
     "T191": "reverse",
-    "T192": "NA3",
-    "T193": "NA4",
+    "T192": "turn left",
+    "T193": "turn right",
     "T194": "stop",
     "T195": "fast forward",
     "T196": "spin left",
@@ -179,6 +179,7 @@
     "T206": "light value",
     "T207": "magnet value",
     "T208": "sound value",
+    "T209": "wall value",
 
     "T210": "add",
     "T211": "subtract",
