@@ -145,8 +145,8 @@ namespace microcode {
         "T189": "sparkle",
         "T190": "forward",
         "T191": "reverse",
-        "T192": "NA3",
-        "T193": "NA4",
+        "T192": "turn left",
+        "T193": "turn right",
         "T194": "stop",
         "T195": "fast forward",
         "T196": "spin left",
@@ -162,6 +162,7 @@ namespace microcode {
         "T206": "light value",
         "T207": "magnet value",
         "T208": "sound value",
+        "T209": "wall value",
         "T210": "add",
         "T211": "subtract",
         "T212": "multiply",
@@ -310,8 +311,8 @@ namespace microcode {
         else if (id === "sparkle") tid = 189
         else if (id === "forward") tid = 190
         else if (id === "reverse") tid = 191
-        else if (id === "NA3") tid = 192
-        else if (id === "NA4") tid = 193
+        else if (id === "turn left") tid = 192
+        else if (id === "turn right") tid = 193
         else if (id === "stop") tid = 194
         else if (id === "fast forward") tid = 195
         else if (id === "spin left") tid = 196
@@ -327,6 +328,7 @@ namespace microcode {
         else if (id === "light value") tid = 206
         else if (id === "magnet value") tid = 207
         else if (id === "sound value") tid = 208
+        else if (id === "wall value") tid = 209
         else if (id === "add") tid = 210
         else if (id === "subtract") tid = 211
         else if (id === "multiply") tid = 212

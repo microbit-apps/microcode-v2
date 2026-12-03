@@ -177,7 +177,7 @@ namespace microcode {
             handler: (sensorTid: number, filter: number) => void,
         ) {
             this._handler = (tid, filter) => {
-                if (tid >= 0 && filter) handler(tid, filter)
+                if (tid >= 0 && filter !== undefined) handler(tid, filter)
             }
         }
 

@@ -121,6 +121,7 @@
         "206": "light_sensor",
         "207": "ui.magnet",
         "208": "microphone",
+        "209": "car_wall",
         "254": "decimalEditor",
         "255": "decimalEditor"
     },
