@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../ui-core"
+		},
+		{
+			"path": "../ui-controls"
+		}
+	]
+}
